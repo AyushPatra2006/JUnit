@@ -24,7 +24,7 @@ public class MyList<ElementType> implements ListADT<ElementType> {
      */
     @Override
     public void add(ElementType element) {
-        doubleCapacityWhenNeeded();
+	doubleCapacityWhenNeeded();
         
         array[size] = element;
         size++;
@@ -59,7 +59,7 @@ public class MyList<ElementType> implements ListADT<ElementType> {
     public ElementType remove(int index) {
         validateIndex(index);
         // save element being removed to return below
-        ElementType returnValue = array[index];
+        ElementType returnValue = array[0]; // 	Made return alway the first element thus the remove is false for most cases
         // move elements at higher indexed down one position
         for(int i = index; i<size; i++)
             array[i] = array[i+1];

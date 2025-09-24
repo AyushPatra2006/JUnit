@@ -16,6 +16,12 @@ public class Main {
         // TODO: add code here to trade the cheetah for a fox
         // 1) remove the cheetah element from miniZoo
         // 2) add a new element with the value "fox" to miniZoo
+	for(int i = 0;i<miniZoo.size();i++){
+		if(miniZoo.get(i) == "cheetah"){
+			miniZoo.remove(i);
+		}
+	}
+	miniZoo.add("fox");
         
         System.out.println("Miniature Zoo ended with: "+miniZoo);
     }
